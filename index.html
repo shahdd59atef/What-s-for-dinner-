@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's for dinner</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body>
+<nav class="navbar">
+    <div class="navbar-container">
+        <div class="navbar-left">
+            <div class="navbar-logo">
+                <i class="bi bi-cup-straw"></i>
+            </div>
+            <div class="navbar-brand">
+                <h1>What's For Dinner</h1>
+                <p>Your daily meal inspiration</p>
+            </div>
+        </div>
+        <div class="navbar-right">
+            <button class="navbar-icon"><i class="bi bi-bookmark"></i></button>
+            <button class="navbar-icon"><i class="bi bi-arrow-clockwise"></i></button>
+            <button class="navbar-icon"><i class="bi bi-gear"></i></button>
+            <button class="navbar-icon navbar-avatar"><i class="bi bi-person-circle"></i></button>
+        </div>
+    </div>
+</nav>
+
+<div class="recipe-card">
+    <div class="left">
+        <img id="meal-image" src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?q=80&w=800&auto=format&fit=crop" 
+             alt="meal photo">
+        <div class="info-boxes">
+            <div class="info">
+                <i class="bi bi-clock"></i>
+                <div>
+                    <p class="label">Prep Time</p>
+                    <p class="value" id="prep-time">20 min</p>
+                </div>
+            </div>
+            <div class="info">
+                <i class="bi bi-fire"></i>
+                <div>
+                    <p class="label">Cook Time</p>
+                    <p class="value" id="cook-time">30 min</p>
+                </div>
+            </div>
+            <div class="info">
+                <i class="bi bi-people"></i>
+                <div>
+                    <p class="label">Servings</p>
+                    <p class="value" id="servings">4 people</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="right">
+
+        <div class="badges">
+            <span class="badge green" id="badge-difficulty">Intermediate</span>
+            <span class="badge blue" id="badge-category">Asian</span>
+        </div>
+
+        <h2 id="meal-name">Chicken Tikka Masala</h2>
+        <p class="desc" id="meal-desc">Rich and creamy Indian curry with tender chicken pieces</p>
+
+        <div class="alert" id="meal-alert">
+            <strong>Extended Preparation Time</strong><br>
+            This recipe requires more than 45 minutes to prepare. Plan accordingly!
+        </div>
+
+        <div class="tabs">
+            <button class="active" id="tab-ing">Ingredients</button>
+            <button id="tab-inst">Instructions</button>
+            <button id="tab-nut">Nutrition</button>
+        </div>
+        <div class="ingredients-box" id="ingredients-box">
+            <div id="ingredients"></div>
+        </div>
+        <div class="ingredients-box" id="instructions-box" style="display:none;">
+            <ol id="instructions"></ol>
+        </div>
+        <div class="ingredients-box" id="nutrition-box" style="display:none;">
+            <div class="nut-item">Calories: <span id="nut-cal"></span></div>
+            <div class="nut-item">Protein: <span id="nut-pro"></span></div>
+            <div class="nut-item">Carbs: <span id="nut-carb"></span></div>
+            <div class="nut-item">Fat: <span id="nut-fat"></span></div>
+            <div class="nut-item">Sodium: <span id="nut-sodium"></span></div>
+        </div>
+
+        <button class="btn-random" id="btn-random" style="margin-top:20px;">Try Another Recipe</button>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
